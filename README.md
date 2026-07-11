@@ -57,15 +57,6 @@ cd taskflow-todo
 
 Open `index.html` in your preferred web browser.
 
-## Screenshots
-
-### Home
-
-![Home](screenshots/home.png)
-
-### Drag and Drop
-
-![Drag and Drop](screenshots/drag-drop.png)
 
 ## Future Improvements
 
